@@ -1,0 +1,5 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2004,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Mauritania - Enquete Permanente sur les Conditions de Vie des menages 2014,SH_XPD_EARN10,478,PT,2024-12-03T00:00:00,2014,10.54
+2014,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Mauritania - Enquete Permanente sur les Conditions de Vie des menages 2014,SH_XPD_EARN10,478,PT,2024-12-03T00:00:00,2014,11.66
+2004,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Mauritania - Enquete Permanente sur les Conditions de Vie des menages 2014,SH_XPD_EARN25,478,PT,2024-12-03T00:00:00,2014,1.81
+2014,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Mauritania - Enquete Permanente sur les Conditions de Vie des menages 2014,SH_XPD_EARN25,478,PT,2024-12-03T00:00:00,2014,2.95
